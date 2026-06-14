@@ -1,0 +1,202 @@
+﻿
+Running 6 tests using 1 worker
+
+[1A[2K[1/6] [chromium] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page
+[1A[2K  1) [chromium] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:11:5
+
+    Error Context: test-results\edc-EDC-site-automation-Validate-About-Us-Page-chromium\error-context.md
+
+
+[1A[2K[2/6] [chromium] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer
+[1A[2K  2) [chromium] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:20:5
+
+    Error Context: test-results\edc-EDC-site-automation-Va-22085-gital-Inventories-in-Footer-chromium\error-context.md
+
+
+[1A[2K[3/6] [firefox] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page
+[1A[2K  3) [firefox] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:11:5
+
+    Error Context: test-results\edc-EDC-site-automation-Validate-About-Us-Page-firefox\error-context.md
+
+
+[1A[2K[4/6] [firefox] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer
+[1A[2K  4) [firefox] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:20:5
+
+    Error Context: test-results\edc-EDC-site-automation-Va-22085-gital-Inventories-in-Footer-firefox\error-context.md
+
+
+[1A[2K[5/6] [webkit] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page
+[1A[2K  5) [webkit] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+    [2m    - locator resolved to <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a>[22m
+    [2m    - unexpected value "hidden"[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:11:5
+
+    Error Context: test-results\edc-EDC-site-automation-Validate-About-Us-Page-webkit\error-context.md
+
+
+[1A[2K[6/6] [webkit] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer
+[1A[2K  6) [webkit] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+
+    Error: [2mexpect([22m[31mlocator[39m[2m).[22mtoBeVisible[2m([22m[2m)[22m failed
+
+    Locator: locator('a[href="/EDC/About-us.php"]')
+    Expected: visible
+    Error: strict mode violation: locator('a[href="/EDC/About-us.php"]') resolved to 2 elements:
+        1) <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a> aka getByLabel('EDC').locator('a').filter({ hasText: 'About us' })
+        2) <a href="/EDC/About-us.php">ΓÇª</a> aka getByRole('link', { name: 'About US' })
+
+    Call log:
+    [2m  - Expect "toBeVisible" with timeout 5000ms[22m
+    [2m  - waiting for locator('a[href="/EDC/About-us.php"]')[22m
+    [2m    - locator resolved to <a class="dropdown-item" href="/EDC/About-us.php">ΓÇª</a>[22m
+    [2m    - unexpected value "hidden"[22m
+
+
+       at pages\edcHome.page.ts:20
+
+      18 |   async openAboutUs() {
+      19 |     await this.edcMenuLink.click();
+    > 20 |     await expect(this.aboutUsLink).toBeVisible();
+         |                                    ^
+      21 |     await Promise.all([
+      22 |       this.page.waitForURL(/About-us\.php/),
+      23 |       this.aboutUsLink.click(),
+        at EdcHomePage.openAboutUs (C:\Users\alex4\edc-automation-assessment\tests\pages\edcHome.page.ts:20:36)
+        at C:\Users\alex4\edc-automation-assessment\tests\edc.spec.ts:20:5
+
+    Error Context: test-results\edc-EDC-site-automation-Va-22085-gital-Inventories-in-Footer-webkit\error-context.md
+
+
+[1A[2K  6 failed
+    [chromium] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    [chromium] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+    [firefox] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    [firefox] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+    [webkit] ΓÇ║ tests\edc.spec.ts:6:7 ΓÇ║ EDC site automation ΓÇ║ Validate About Us Page ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+    [webkit] ΓÇ║ tests\edc.spec.ts:15:7 ΓÇ║ EDC site automation ΓÇ║ Validate Digital Inventories in Footer 
+
+[36m  Serving HTML report at http://localhost:51537. Press Ctrl+C to quit.[39m
